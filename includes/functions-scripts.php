@@ -41,3 +41,26 @@ function enqueue_admin_scripts() {
 		wp_enqueue_script( 'azrcrv-admin-standard-js' );
 	}
 }
+
+/**
+ * Media uploader.
+ *
+ * @since 1.0.0
+ */
+function media_uploader() {
+	global $pagenow;
+
+	// phpcs:ignore WordPress.Security.NonceVerification.Recommended
+	if ( isset( $_GET['page'] ) && ( $_GET['page'] == PLUGIN_HYPHEN || $_GET['page'] == 'azrcrv-plugin-menu' ) || $pagenow == 'profile.php' || $pagenow == 'edit-user.php' ) {
+		if ( function_exists( 'wp_enqueue_media' ) ) {
+			wp_enqueue_media();
+			wp_dequeue_script( 'jquery-ui-core' );
+			wp_dequeue_script( 'jquery-ui-mouse' );
+			wp_dequeue_script( 'jquery-ui-sortable' );
+		} else {
+			wp_enqueue_script( 'media-upload' );
+			wp_enqueue_script( 'thickbox' );
+			wp_enqueue_style( 'thickbox' );
+		}
+	}
+}

@@ -3,9 +3,9 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Avatars
  * Description:		Allow users to upload their own avatar.
- * Version:			3.0.0
+ * Version:			3.0.1
  * Requires CP:		1.0
- * Requires PHP:	7.4
+ * Requires PHP:	8.2
  * Author:			azurecurve
  * Author URI:		https://development.azurecurve.co.uk/classicpress-plugins/
  * Plugin URI:		https://development.azurecurve.co.uk/classicpress-plugins/avatars/

@@ -18,23 +18,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Media uploader.
- *
- * @since 1.0.0
- */
-function media_uploader() {
-	global $post_type;
-
-	if ( function_exists( 'wp_enqueue_media' ) ) {
-		wp_enqueue_media();
-	} else {
-		wp_enqueue_script( 'media-upload' );
-		wp_enqueue_script( 'thickbox' );
-		wp_enqueue_style( 'thickbox' );
-	}
-}
-
-/**
  *
  * Change default gravatar.
  *
