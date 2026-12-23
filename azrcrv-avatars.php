@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Avatars
  * Description:		Allow users to upload their own avatar.
- * Version:			3.0.1
+ * Version:			3.0.2
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve

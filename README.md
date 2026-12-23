@@ -30,6 +30,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 3.0.2](https://github.com/azurecurve/azrcrv-avatars/releases/tag/v3.0.2)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 3.0.1](https://github.com/azurecurve/azrcrv-avatars/releases/tag/v3.0.1)
 
 * Remove last traces of jQuery to avoid deprecation notices.
